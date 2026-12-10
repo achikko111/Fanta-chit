@@ -2,16 +2,16 @@
 
 心情记录与心事随笔。Android，arm64。
 
-**当前版本：1.5.0（build 56）** ・ [下载 APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.5.0-56/Fanta-chit-1.5.0-arm64-v56.apk)
+**当前版本：1.6.0（build 58）** ・ [下载 APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.6.0-58/Fanta-chit-1.6.0-arm64-v58.apk) ・ [Fantas design 下载站](https://achikko111.github.io/#catalog)
 
 ## 安装说明
 
 - 全部为 arm64 单架构 Android 安装包，下载后用文件管理器打开安装。
 - 若提示「禁止安装未知来源应用」，请在系统设置中允许文件管理器安装权限。
-- 全部版本签名一致（SHA-1 `cc536f3e22f2ae1baea1d605b3b30d45a58ed80f`），可直接覆盖安装，不必先卸载。
+- 构建 58 与上一个公开版本（构建 56）使用相同的签名证书，SHA-1 为 `d17b582875993437280d82c022a926d58dbecb6d`。
 - 每个 Release 内附 `SHA256SUMS.txt`，可 `sha256sum -c` 校验完整性。
 
-## 全部版本（57 个）
+## 全部版本（58 个）
 
 按构建号升序排列，旧版本永久保留，不覆盖、不删除。
 
@@ -73,12 +73,13 @@
 | 1.5.0 | 53 | 19.8 MB | [APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.5.0-53/Fanta-chit-1.5.0-arm64-v53.apk) | 版本号重置为 1.5.0 之后的构建 |
 | 1.5.0 | 54 | 19.8 MB | [APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.5.0-54/Fanta-chit-1.5.0-arm64-v54.apk) | 版本号重置为 1.5.0 之后的构建 |
 | 1.5.0 | 55 | 19.8 MB | [APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.5.0-55/Fanta-chit-1.5.0-arm64-v55.apk) | 版本号重置为 1.5.0 之后的构建 |
-| 1.5.0 **当前** | 56 | 19.9 MB | [APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.5.0-56/Fanta-chit-1.5.0-arm64-v56.apk) | 版本号重置为 1.5.0 之后的构建 |
+| 1.5.0 | 56 | 19.9 MB | [APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.5.0-56/Fanta-chit-1.5.0-arm64-v56.apk) | 版本号重置为 1.5.0 之后的构建 |
+| 1.6.0 **当前** | 58 | 18.9 MB | [APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.6.0-58/Fanta-chit-1.6.0-arm64-v58.apk) | 文字收入识别与手动记账键盘遮挡修复 |
 
 ## 校验值
 
 完整 SHA-256 见各 Release 内的 `SHA256SUMS.txt`。当前版本：
 
 ```
-9e3dc64193606b1a2dec7e2911be71e3dea28fe8782a3d35d4535597edeab45b  Fanta-chit-1.5.0-arm64-v56.apk
+ed29bf5c43c4f8e323ca8434112f521a0b8af91a54fff033940840b188972e6e  Fanta-chit-1.6.0-arm64-v58.apk
 ```
