@@ -2,16 +2,16 @@
 
 心情记录与心事随笔。Android，arm64。
 
-**当前版本：1.6.0（build 58）** ・ [下载 APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.6.0-58/Fanta-chit-1.6.0-arm64-v58.apk) ・ [Fantas design 下载站](https://achikko111.github.io/#catalog)
+**当前版本：1.7.0（build 59）** ・ [下载 APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.7.0-59/Fanta-chit-1.7.0-arm64-v59.apk) ・ [Fantas design 下载站](https://achikko111.github.io/#catalog)
 
 ## 安装说明
 
 - 全部为 arm64 单架构 Android 安装包，下载后用文件管理器打开安装。
 - 若提示「禁止安装未知来源应用」，请在系统设置中允许文件管理器安装权限。
-- 构建 58 与上一个公开版本（构建 56）使用相同的签名证书，SHA-1 为 `d17b582875993437280d82c022a926d58dbecb6d`。
+- 构建 59 与上一个公开版本（构建 58）使用相同的签名证书，SHA-1 为 `d17b582875993437280d82c022a926d58dbecb6d`。
 - 每个 Release 内附 `SHA256SUMS.txt`，可 `sha256sum -c` 校验完整性。
 
-## 全部版本（58 个）
+## 全部版本（59 个）
 
 按构建号升序排列，旧版本永久保留，不覆盖、不删除。
 
@@ -74,12 +74,13 @@
 | 1.5.0 | 54 | 19.8 MB | [APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.5.0-54/Fanta-chit-1.5.0-arm64-v54.apk) | 版本号重置为 1.5.0 之后的构建 |
 | 1.5.0 | 55 | 19.8 MB | [APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.5.0-55/Fanta-chit-1.5.0-arm64-v55.apk) | 版本号重置为 1.5.0 之后的构建 |
 | 1.5.0 | 56 | 19.9 MB | [APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.5.0-56/Fanta-chit-1.5.0-arm64-v56.apk) | 版本号重置为 1.5.0 之后的构建 |
-| 1.6.0 **当前** | 58 | 18.9 MB | [APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.6.0-58/Fanta-chit-1.6.0-arm64-v58.apk) | 文字收入识别与手动记账键盘遮挡修复 |
+| 1.6.0 | 58 | 18.9 MB | [APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.6.0-58/Fanta-chit-1.6.0-arm64-v58.apk) | 文字收入识别与手动记账键盘遮挡修复 |
+| 1.7.0 **当前** | 59 | 20.0 MB | [APK](https://github.com/achikko111/Fanta-chit/releases/download/v1.7.0-59/Fanta-chit-1.7.0-arm64-v59.apk) | 4×2 桌面小部件「快捷记账」与桌面就地记账浮层 |
 
 ## 校验值
 
 完整 SHA-256 见各 Release 内的 `SHA256SUMS.txt`。当前版本：
 
 ```
-ed29bf5c43c4f8e323ca8434112f521a0b8af91a54fff033940840b188972e6e  Fanta-chit-1.6.0-arm64-v58.apk
+3243878510daf1dead0186c3f46613a88f236d3ba80944116df25676f714f721  Fanta-chit-1.7.0-arm64-v59.apk
 ```
